@@ -6,9 +6,9 @@
 
 <br />
 
-[![X](https://img.shields.io/badge/X-@cxylaze-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/cxylaze)
-[![Bugcrowd](https://img.shields.io/badge/Bugcrowd-cxylaze-F26522?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/cxylaze)
-[![HackerOne](https://img.shields.io/badge/HackerOne-cxylaze-000000?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/cxylaze)
+[![X](https://img.shields.io/badge/X-@cxylaz-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/cxylaze)
+[![Bugcrowd](https://img.shields.io/badge/Bugcrowd-cxylaz-F26522?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/cxylaze)
+[![HackerOne](https://img.shields.io/badge/HackerOne-cxylaz-000000?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/cxylaze)
 [![Focus](https://img.shields.io/badge/Focus-Bug%20Bounty%20%2B%20Web3-22c55e?style=for-the-badge)](https://bugcrowd.com/h/cxylaze)
 [![Status](https://img.shields.io/badge/Status-Slow%20to%20respond.%20Fast%20to%20verify.-7c3aed?style=for-the-badge)](https://x.com/cxylaze)
 
@@ -95,7 +95,7 @@ No real-user data. No brute force. No scanner spam.
 
 <div align="center">
 
-**X:** [@cxylaze](https://x.com/cxylaze) &nbsp;·&nbsp; **Bugcrowd:** [bugcrowd.com/h/cxylaze](https://bugcrowd.com/h/cxylaze) &nbsp;·&nbsp; **HackerOne:** [hackerone.com/cxylaze](https://hackerone.com/cxylaze)
+**X:** [@cxylaz](https://x.com/cxylaze) &nbsp;·&nbsp; **Bugcrowd:** [cxylaz](https://bugcrowd.com/h/cxylaze) &nbsp;·&nbsp; **HackerOne:** [cxylaz](https://hackerone.com/cxylaze)
 
 ### Slow to respond. Fast to verify.
 
