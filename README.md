@@ -1,16 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:22c55e&height=220&section=header&text=cxylaze&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hunting%20bugs.%20Chasing%20alpha.%20Shipping%20weird%20internet%20things.&descAlignY=58&descSize=18" alt="cxylaze banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:22c55e&height=220&section=header&text=cxylaz&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hunting%20bugs.%20Chasing%20alpha.%20Shipping%20weird%20internet%20things.&descAlignY=58&descSize=18" alt="cxylaz banner" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=760&lines=Bug+bounty+hunter;Web3+explorer;Authorization+flaws+%7C+IDOR+%7C+Stored+XSS;Gate+first.+Prove+with+dummy+data.+Report+clean." alt="Typing intro" />
 
 <br />
 
 [![X](https://img.shields.io/badge/X-@cxylaze-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/cxylaze)
-[![GitHub](https://img.shields.io/badge/GitHub-cxylaze-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cxylaze)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-cxylaze-F26522?style=for-the-badge&logo=bugcrowd&logoColor=white)](https://bugcrowd.com/h/cxylaze)
 [![HackerOne](https://img.shields.io/badge/HackerOne-cxylaze-000000?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/cxylaze)
-[![Focus](https://img.shields.io/badge/Focus-Bug%20Bounty%20%2B%20Web3-22c55e?style=for-the-badge)](https://github.com/cxylaze)
+[![Focus](https://img.shields.io/badge/Focus-Bug%20Bounty%20%2B%20Web3-22c55e?style=for-the-badge)](https://bugcrowd.com/h/cxylaze)
 [![Status](https://img.shields.io/badge/Status-Slow%20to%20respond.%20Fast%20to%20verify.-7c3aed?style=for-the-badge)](https://x.com/cxylaze)
 
 </div>
@@ -21,7 +20,7 @@
 
 ```bash
 $ whoami
-cxylaze
+cxylaz
 
 $ cat focus.txt
 bug bounty · web3 · agents · weird internet things
@@ -96,7 +95,7 @@ No real-user data. No brute force. No scanner spam.
 
 <div align="center">
 
-**X:** [@cxylaze](https://x.com/cxylaze) &nbsp;·&nbsp; **GitHub:** [github.com/cxylaze](https://github.com/cxylaze) &nbsp;·&nbsp; **Bugcrowd:** [bugcrowd.com/h/cxylaze](https://bugcrowd.com/h/cxylaze) &nbsp;·&nbsp; **HackerOne:** [hackerone.com/cxylaze](https://hackerone.com/cxylaze)
+**X:** [@cxylaze](https://x.com/cxylaze) &nbsp;·&nbsp; **Bugcrowd:** [bugcrowd.com/h/cxylaze](https://bugcrowd.com/h/cxylaze) &nbsp;·&nbsp; **HackerOne:** [hackerone.com/cxylaze](https://hackerone.com/cxylaze)
 
 ### Slow to respond. Fast to verify.
 
